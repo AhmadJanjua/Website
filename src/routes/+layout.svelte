@@ -11,7 +11,25 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
+<div id="center">
+	<div id="contents">
+		<Navigation />
+		{@render children()}
+		<Footer />
+	</div>
+</div>
 
-<Navigation />
-{@render children()}
-<Footer />
+<style>
+	@media (min-width: 720px) {
+		#center {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		#contents {
+			max-width: 720px;
+			width: 100%;
+		}
+	}
+</style>
