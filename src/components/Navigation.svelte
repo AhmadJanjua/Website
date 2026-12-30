@@ -1,8 +1,11 @@
+<script lang="ts">
+    import { resolve } from "$app/paths";
+</script>
 <nav>
-    <a href="/">About</a>
-    <a href="/blogs">Blogs</a>
-    <a href="/projects">Projects</a>
-    <a href="/photos">Photos</a>
+    <a href={resolve("/")}>About</a>
+    <a href={resolve("/blogs")}>Blogs</a>
+    <a href={resolve("/projects")}>Projects</a>
+    <a href={resolve("/photos")}>Photos</a>
 </nav>
 
 <style>
