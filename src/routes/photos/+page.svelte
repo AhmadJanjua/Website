@@ -1,1 +1,129 @@
+<script lang="ts">
+    import picture0 from '#lib/assets/gallery/horizontal-10.AVIF';
+    import picture1 from '#lib/assets/gallery/horizontal-11.AVIF';
+    import picture2 from '#lib/assets/gallery/horizontal-12.AVIF';
+    import picture3 from '#lib/assets/gallery/horizontal-14.AVIF';
+    import picture4 from '#lib/assets/gallery/horizontal-15.AVIF';
+    import picture5 from '#lib/assets/gallery/horizontal-19.AVIF';
+    import picture6 from '#lib/assets/gallery/horizontal-2.AVIF';
+    import picture7 from '#lib/assets/gallery/horizontal-20.AVIF';
+    import picture8 from '#lib/assets/gallery/horizontal-4.AVIF';
+    import picture9 from '#lib/assets/gallery/horizontal-5.AVIF';
+    import picture10 from '#lib/assets/gallery/horizontal-6.AVIF';
+    import picture11 from '#lib/assets/gallery/horizontal-7.AVIF';
+    import picture12 from '#lib/assets/gallery/horizontal-8.AVIF';
+    import picture13 from '#lib/assets/gallery/horizontal-9.AVIF';
+    import picture14 from '#lib/assets/gallery/new-1.AVIF';
+    import picture15 from '#lib/assets/gallery/new-10.AVIF';
+    import picture16 from '#lib/assets/gallery/new-11.AVIF';
+    import picture17 from '#lib/assets/gallery/new-2.AVIF';
+    import picture18 from '#lib/assets/gallery/new-3.AVIF';
+    import picture19 from '#lib/assets/gallery/new-4.AVIF';
+    import picture20 from '#lib/assets/gallery/new-5.AVIF';
+    import picture21 from '#lib/assets/gallery/new-6.AVIF';
+    import picture22 from '#lib/assets/gallery/new-7.AVIF';
+    import picture23 from '#lib/assets/gallery/new-8.AVIF';
+    import picture24 from '#lib/assets/gallery/new-9.AVIF';
+    import picture25 from '#lib/assets/gallery/vertical-1.AVIF';
+    import picture26 from '#lib/assets/gallery/vertical-10.AVIF';
+    import picture27 from '#lib/assets/gallery/vertical-11.AVIF';
+    import picture28 from '#lib/assets/gallery/vertical-12.AVIF';
+    import picture29 from '#lib/assets/gallery/vertical-13.AVIF';
+    import picture30 from '#lib/assets/gallery/vertical-14.AVIF';
+    import picture31 from '#lib/assets/gallery/vertical-15.AVIF';
+    import picture32 from '#lib/assets/gallery/vertical-16.AVIF';
+    import picture33 from '#lib/assets/gallery/vertical-17.AVIF';
+    import picture34 from '#lib/assets/gallery/vertical-18.AVIF';
+    import picture35 from '#lib/assets/gallery/vertical-19.AVIF';
+    import picture36 from '#lib/assets/gallery/vertical-2.AVIF';
+    import picture37 from '#lib/assets/gallery/vertical-20.AVIF';
+    import picture38 from '#lib/assets/gallery/vertical-21.AVIF';
+    import picture39 from '#lib/assets/gallery/vertical-22.AVIF';
+    import picture40 from '#lib/assets/gallery/vertical-24.AVIF';
+    import picture41 from '#lib/assets/gallery/vertical-25.AVIF';
+    import picture42 from '#lib/assets/gallery/vertical-26.AVIF';
+    import picture43 from '#lib/assets/gallery/vertical-27.AVIF';
+    import picture44 from '#lib/assets/gallery/vertical-28.AVIF';
+    import picture45 from '#lib/assets/gallery/vertical-29.AVIF';
+    import picture46 from '#lib/assets/gallery/vertical-3.AVIF';
+    import picture47 from '#lib/assets/gallery/vertical-30.AVIF';
+    import picture48 from '#lib/assets/gallery/vertical-31.AVIF';
+    import picture49 from '#lib/assets/gallery/vertical-32.AVIF';
+    import picture50 from '#lib/assets/gallery/vertical-33.AVIF';
+    import picture51 from '#lib/assets/gallery/vertical-34.AVIF';
+    import picture52 from '#lib/assets/gallery/vertical-35.AVIF';
+    import picture53 from '#lib/assets/gallery/vertical-4.AVIF';
+    import picture54 from '#lib/assets/gallery/vertical-5.AVIF';
+    import picture55 from '#lib/assets/gallery/vertical-6.AVIF';
+    import picture56 from '#lib/assets/gallery/vertical-7.AVIF';
+    import picture57 from '#lib/assets/gallery/vertical-8.AVIF';
+    import picture58 from '#lib/assets/gallery/vertical-9.AVIF';
+</script>
+
 <h1>Photos</h1>
+
+<img src={picture0} alt="horizontal-10" />
+<img src={picture1} alt="horizontal-11" />
+<img src={picture2} alt="horizontal-12" />
+<img src={picture3} alt="horizontal-14" />
+<img src={picture4} alt="horizontal-15" />
+<img src={picture5} alt="horizontal-19" />
+<img src={picture6} alt="horizontal-2" />
+<img src={picture7} alt="horizontal-20" />
+<img src={picture8} alt="horizontal-4" />
+<img src={picture9} alt="horizontal-5" />
+<img src={picture10} alt="horizontal-6" />
+<img src={picture11} alt="horizontal-7" />
+<img src={picture12} alt="horizontal-8" />
+<img src={picture13} alt="horizontal-9" />
+<img src={picture14} alt="new-1" />
+<img src={picture15} alt="new-10" />
+<img src={picture16} alt="new-11" />
+<img src={picture17} alt="new-2" />
+<img src={picture18} alt="new-3" />
+<img src={picture19} alt="new-4" />
+<img src={picture20} alt="new-5" />
+<img src={picture21} alt="new-6" />
+<img src={picture22} alt="new-7" />
+<img src={picture23} alt="new-8" />
+<img src={picture24} alt="new-9" />
+<img src={picture25} alt="vertical-1" />
+<img src={picture26} alt="vertical-10" />
+<img src={picture27} alt="vertical-11" />
+<img src={picture28} alt="vertical-12" />
+<img src={picture29} alt="vertical-13" />
+<img src={picture30} alt="vertical-14" />
+<img src={picture31} alt="vertical-15" />
+<img src={picture32} alt="vertical-16" />
+<img src={picture33} alt="vertical-17" />
+<img src={picture34} alt="vertical-18" />
+<img src={picture35} alt="vertical-19" />
+<img src={picture36} alt="vertical-2" />
+<img src={picture37} alt="vertical-20" />
+<img src={picture38} alt="vertical-21" />
+<img src={picture39} alt="vertical-22" />
+<img src={picture40} alt="vertical-24" />
+<img src={picture41} alt="vertical-25" />
+<img src={picture42} alt="vertical-26" />
+<img src={picture43} alt="vertical-27" />
+<img src={picture44} alt="vertical-28" />
+<img src={picture45} alt="vertical-29" />
+<img src={picture46} alt="vertical-3" />
+<img src={picture47} alt="vertical-30" />
+<img src={picture48} alt="vertical-31" />
+<img src={picture49} alt="vertical-32" />
+<img src={picture50} alt="vertical-33" />
+<img src={picture51} alt="vertical-34" />
+<img src={picture52} alt="vertical-35" />
+<img src={picture53} alt="vertical-4" />
+<img src={picture54} alt="vertical-5" />
+<img src={picture55} alt="vertical-6" />
+<img src={picture56} alt="vertical-7" />
+<img src={picture57} alt="vertical-8" />
+<img src={picture58} alt="vertical-9" />
+
+<style>
+    img {
+        height: 100px;
+    }
+</style>
